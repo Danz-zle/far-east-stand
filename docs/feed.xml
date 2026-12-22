@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Far East Stand</title>
+    <link>https://danz-zle.github.io/far-east-stand</link>
+    <atom:link href="https://danz-zle.github.io/far-east-stand/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-gb</language>
+    <description>A view from the East. After every Manchester United match, we pull together what Cantonese-speaking pundits are saying, show where they agree and disagree, and add our own take. An unofficial show, not affiliated with any club. Narrated by an AI voice.</description>
+    <itunes:author>The Far East Stand</itunes:author>
+    <itunes:owner>
+      <itunes:name>The Far East Stand</itunes:name>
+      <itunes:email>bigcowliu@yahoo.com.sg</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://danz-zle.github.io/far-east-stand/cover.jpg"/>
+    <itunes:category text="Sports">
+      <itunes:category text="Soccer"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Bottom at Christmas, Fighting in the Dark</title>
+      <description>The Cantonese-speaking pundits dissect a dramatic 3-2 defeat at Arsenal, where the blame lies, and Manchester United's mounting relegation peril.
+
+This is an unofficial fan show, not affiliated with any club. Narrated by an AI voice.</description>
+      <enclosure url="https://danz-zle.github.io/far-east-stand/episodes/2026-12-22-bottom-at-christmas-fighting-in-the-dark.mp3" length="4955369" type="audio/mpeg"/>
+      <guid isPermaLink="false">ec2b7df5-cf9d-41be-ae5f-120fc0bd3cd4</guid>
+      <pubDate>Tue, 22 Dec 2026 05:45:43 +0000</pubDate>
+      <itunes:duration>00:06:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
